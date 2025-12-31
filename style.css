@@ -1,0 +1,97 @@
+body {
+  background: #24243e;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  color: #fff;
+  padding: 10px;
+}
+
+.card {
+  background: rgba(0,0,0,0.85);
+  padding: 25px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+#playerName {
+  padding: 10px 15px;
+  border-radius: 15px;
+  display: inline-block;
+  font-weight: bold;
+  color: #fff;
+}
+
+#playerAvatar {
+  margin-left: 10px;
+  display: inline-block;
+  transition: transform 0.3s;
+}
+
+.avatar-vote {
+  animation: shake 0.5s;
+}
+
+@keyframes shake {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(5deg); }
+  50% { transform: rotate(-5deg); }
+  75% { transform: rotate(5deg); }
+  100% { transform: rotate(0deg); }
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  margin-bottom: 10px;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  margin-top: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  background: #444;
+  color: #fff;
+  transition: all 0.2s ease;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #555;
+}
+
+.buttons button {
+  background: #666;
+  color: #fff;
+  margin: 5px 0;
+}
+
+.buttons button:hover {
+  background: #777;
+}
+
+#votePop {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 1000;
+}
+
+.share-container {
+  margin-top: 15px;
+}

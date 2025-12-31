@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yalan Dolan - Full</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <div id="playerDisplay">
+    <h2 id="playerName">Kullanıcı: Henüz seçilmedi <span id="playerAvatar"></span></h2>
+  </div>
+
+  <div id="loginDiv">
+    <input type="text" id="nameInput" placeholder="İsmini yaz">
+    <button onclick="setName()">İsmi Seç</button>
+    <p>WhatsApp link ile giriş yaptıysan sadece ismini yaz ve devam et.</p>
+  </div>
+
+  <div id="gameDiv" style="display:none;">
+    <h2 id="question">Sorunu yaz</h2>
+    <p id="timer"></p>
+
+    <input type="text" id="questionInput" placeholder="Sorunu buraya yaz">
+    <button onclick="addQuestion()">Soruyu Ekle</button>
+    <button onclick="startGame()">Oyunu Başlat</button>
+
+    <div class="buttons">
+      <button onclick="vote('Bayram')">BAYRAM</button>
+      <button onclick="vote('Mehmet')">MEHMET</button>
+      <button onclick="vote('Ömer')">ÖMER</button>
+      <button onclick="vote('Eyüp')">EYÜP</button>
+      <button onclick="vote('Tolga')">TOLGA</button>
+    </div>
+
+    <div id="votePop"></div>
+    <div id="result"></div>
+    <div id="scores"><h3>🏆 Puan Tablosu</h3></div>
+
+    <div class="share-container">
+      <input type="text" id="shareName" placeholder="WhatsApp için ismini yaz">
+      <button onclick="generateLink()">WhatsApp Link Oluştur</button>
+      <p id="shareLink"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
